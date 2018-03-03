@@ -1,6 +1,6 @@
 ![ecommerce drop shipping tips](https://i.imgur.com/J8QzAtA.jpg)
 
-`<iframe width="560" height="315" src="https://www.youtube.com/embed/KtfSq9Te2sU" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>`
+<iframe width="560" height="315" src="https://www.youtube.com/embed/KtfSq9Te2sU" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 A decline in economy has resulted in an increasing trend towards the drop-shipping transactions, which has provided a way for the e-tailers to stay competitive. While the brick-and-mortar stores have started to hedge bets as they have seen the physical retail profits and sales slide carelessly.
 
