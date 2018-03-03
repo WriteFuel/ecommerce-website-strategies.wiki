@@ -1,3 +1,5 @@
+![ecommerce drop shipping tips](https://i.imgur.com/J8QzAtA.jpg)
+
 A decline in economy has resulted in an increasing trend towards the drop-shipping transactions, which has provided a way for the e-tailers to stay competitive. While the brick-and-mortar stores have started to hedge bets as they have seen the physical retail profits and sales slide carelessly.
 
 The drop-shipping programs have offered a way for e-tailers to expand product lines with ease and to meet up to demands of shoppers without any overhead risks, storage or inventory investment requirements. 
@@ -11,6 +13,8 @@ Over and above the advantage of expanding inventory options, the process of drop
 There are several growth opportunities for the online retailers that are in search of establishing successful drop-shipping programs. However, it is of importance to gain an understanding of potential challenges which could come about and the way to implement clever strategies to overcome and avoid them.
 
 The establishment of a drop-shipping program has the ability to change the owner of a websites job in a dramatic way, as the majority did not plan to become fulfillment and shipping experts. 
+
+![Shipping](https://i.imgur.com/9VP7L5E.jpg)
 
 If the right system has not been implemented, the responsibilities of the e-tailer can become extremely complex. This can include out-of-date business practices such as becoming the middle-man between the customers and the supplier, monitoring of a multitude of inventory stocks and manually completing shipping orders. 
 
@@ -33,6 +37,7 @@ When you use a drop-shipping solution that is sophisticated which is able to tra
 ### • Multiple Resource Management
 
 Online retailers are also able to benefit from the feature-rich platforms which are able to manage as well as ship from various inventory supplies, along with fulfillment houses, in-house stock and drop-shippers. When you have up-to-date and smart technology behind your e-commerce solution it provides a way for owners of businesses to synergize and maximize resources, opposed to struggling with having to consolidate as well as eliminate the valuable resources in order to fit into a system that is inadequate. 
+![ecommerce shipping](https://i.imgur.com/rl7zF0B.jpg)
 
 ### • Comfortable Shipping
 
